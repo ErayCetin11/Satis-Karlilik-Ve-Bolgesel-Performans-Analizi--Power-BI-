@@ -1,0 +1,1 @@
+# Sat--K-rl-l-k-Ve-B-lgesel-Performans-Analizi--Power-BI-
